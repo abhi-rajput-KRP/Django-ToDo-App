@@ -16,13 +16,16 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from home.views import home_page,todo,goal,delete_goal,delete_task
+from home.views import home_page,todo,goal,delete_goal,delete_task,login_page,register_page,logout_func
 
 urlpatterns = [
     path('',home_page),
+    path('register/',register_page),
+    path('login/',login_page),
     path('todo/',todo),
     path('goal/',goal),
     path('delete_goal/<id>',delete_goal),
     path('delete_task/<id>',delete_task),
+    path('logout/',logout_func),
     path('admin/', admin.site.urls),
 ]

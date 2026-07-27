@@ -13,10 +13,12 @@
       <div class="text-center">
         <h1 class="text-5xl font-semibold tracking-tight text-balance text-white sm:text-7xl">A Basic ToDo App</h1>
         <p class="mt-8 text-lg font-medium text-pretty text-gray-400 sm:text-xl/8">bahot din ho gaye the code kiye toh just trying stuff out ki wapas flow bane</p>
+        {% if not user.is_authenticated %}
         <div class="mt-10 flex items-center justify-center gap-x-6">
-          <a href="/todo/" class="rounded-md bg-indigo-500 px-3.5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-indigo-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500">My Todos</a>
-          <a href="/goal/" class="text-sm/6 font-semibold text-white">My Goals <span aria-hidden="true">→</span></a>
+          <a href="/login/" class="rounded-md bg-indigo-500 px-3.5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-indigo-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500">Log In</a>
+          <a href="/register/" class="text-sm/6 font-semibold text-white">Create Account<span aria-hidden="true">→</span></a>
         </div>
+        {% endif %}
       </div>
     </div>
     </div>

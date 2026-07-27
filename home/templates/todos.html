@@ -25,7 +25,9 @@
 <div class="text-white mt-20">
 {% for task in tasks %}
     <div class="flex my-3 bg-neutral-primary-soft block max-w-sm p-6 border rounded-xl shadow-xs">
+        <div style="width: 80%;">
         <h5 class="mr-1 p-1 mb-1 text-l ">{{task.task}}</h5>
+        </div>
         <a href="/delete_task/{{task.id}}"
             class="rounded-md ml-10 h-10 bg-indigo-500 px-3 py-2 font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 self-center justify-self-end">
             Done
